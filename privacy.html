@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — AI Chat Navigator</title>
+  <style>
+    body {
+      margin: 0;
+      background: #101218;
+      color: #e8eaef;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      line-height: 1.55;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+    h1 { font-size: 28px; margin: 0 0 8px; }
+    h2 { font-size: 18px; margin: 28px 0 8px; color: #e4c37a; }
+    p, li { color: #d5dbe6; }
+    .meta { color: #9aa3b5; margin-bottom: 24px; }
+    a { color: #e4c37a; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">AI Chat Navigator · Effective date: December 27, 2026</p>
+
+    <p>This policy describes how the AI Chat Navigator browser extension handles information. The extension adds a prompt navigator to ChatGPT, Claude, and Google Gemini pages, lets you star prompts, and can export a conversation to a Markdown file.</p>
+
+    <h2>Information the extension handles</h2>
+    <p>AI Chat Navigator does not require an account and does not operate its own server. It handles the following information only to provide the features you use:</p>
+    <ul>
+      <li><strong>Conversation text on the current page.</strong> On chatgpt.com, claude.ai, and google.com, the extension reads user and assistant messages that are already displayed in the open tab. It uses that text to build the prompt list, search, jump to a message, and create a Markdown export. This reading happens in your browser.</li>
+      <li><strong>Starred prompts.</strong> If you star a prompt, the extension stores an identifier for that prompt and the page URL in <code>chrome.storage.local</code> on your device.</li>
+      <li><strong>License status.</strong> If you activate Pro, the extension stores the license key and whether it is valid in <code>chrome.storage.local</code> on your device.</li>
+      <li><strong>Panel state.</strong> Whether the panel is collapsed is stored in the tab’s <code>sessionStorage</code> and is cleared when the tab session ends.</li>
+    </ul>
+
+    <h2>How information is used</h2>
+    <p>Information is used only to show the navigator, remember stars for the current page, remember Pro access, and export a Markdown file when you click Export Markdown. The Markdown file is saved by your browser to your computer. The extension does not upload chat content, stars, or exported files to the developer.</p>
+
+    <h2>License checks</h2>
+    <p>When you enter a license key, or when the extension rechecks a saved key, it sends that license key and the Gumroad product identifier to Gumroad at <code>https://api.gumroad.com/v2/licenses/verify</code>. Gumroad returns whether the purchase is valid. Gumroad’s handling of that request is governed by Gumroad’s own privacy policy. The test key used during development is checked locally and is not sent to Gumroad.</p>
+    <p>If you open the upgrade link, your browser goes to the checkout page configured for the product. Payment details are entered on that checkout page, not inside the extension.</p>
+
+    <h2>What the extension does not do</h2>
+    <ul>
+      <li>It does not sell, rent, or share conversation content or starred prompts.</li>
+      <li>It does not use advertising, analytics, or tracking pixels.</li>
+      <li>It does not collect your name, email address, or payment card details.</li>
+      <li>It does not read pages other than the sites listed in the extension.</li>
+    </ul>
+
+    <h2>Storage and retention</h2>
+    <p>Stars and the license key stay in Chrome’s local extension storage until you remove the stars, clear the extension’s data, or uninstall the extension. Uninstalling AI Chat Navigator removes the data stored by the extension. Session panel state ends with the browser tab session.</p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><strong>storage</strong> saves starred prompts and license status on your device.</li>
+      <li><strong>Host access</strong> to chatgpt.com, claude.ai, and google.com lets the extension read the open conversation and show the panel.</li>
+      <li><strong>Host access</strong> to api.gumroad.com lets the extension verify a Pro license key.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>AI Chat Navigator is not directed at children under 13, and it does not knowingly collect personal information from children.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the updated text and effective date will be published with the extension.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy can be sent through the developer contact on the AI Chat Navigator listing in the Chrome Web Store.</p>
+
+    <h2>Limited Use</h2>
+    <p>The use of information received from the pages where the extension runs, and the transfer of that information, adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+  </main>
+</body>
+</html>
